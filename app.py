@@ -9,11 +9,11 @@ import pandas as pd           # Manejo de datos tabulares (DataFrames)
 st.set_page_config(page_title="Métodos Numéricos", layout="wide", page_icon="smile")
 
 algorithm, inicio, analitico, ejemplos, aplicaciones, conclusion = st.tabs(
-    ["Developer Algorithm", "Inicio", "Analítico vs Numérico", "Ejemplos", "Aplicaciones", "Conclusión"]
+    ["Community of Algorithm Developers", "Inicio", "Analítico vs Numérico", "Ejemplos", "Aplicaciones", "Conclusión"]
 )
 
 with algorithm:
-    st.header("Integrantes del grupo - Developer Algorithm")
+    st.header("Community of Algorithm Developers")
     st.markdown("""
     ### Miembros:
     - Carla Valeria Encinas Cano - Lider de Grupo
@@ -469,8 +469,8 @@ with aplicaciones:
         """)
 
         S0 = st.number_input("Precio inicial S0 (en BOB)", value=100)
-        mu = st.number_input("Tasa esperada (mu, en decimal, ej. 0.05 para 5%)", value=0.05)
-        sigma = st.number_input("Volatilidad (sigma, en decimal, ej. 0.2 para 20%)", value=0.2)
+        mu = st.number_input("Tasa esperada (en decimal, ej. 0.05 para 5%)", value=0.05)
+        sigma = st.number_input("Volatilidad (en decimal, ej. 0.2 para 20%)", value=0.2)
         T = st.number_input("Tiempo (años)", value=1)
         sims = st.slider("Número de simulaciones", 100, 20000, 5000)
 
@@ -492,12 +492,14 @@ with aplicaciones:
         Esto permite desarrollar simulaciones, optimizaciones y análisis de datos de forma eficiente y con gran soporte comunitario.
 
         ### Recursos recomendados para profundizar
-        - **Documentación oficial de Python**: [https://docs.python.org/3/](https://docs.python.org/3/)  
-        - **Curso de Python para Ciencia de Datos y Métodos Numéricos (YouTube)**:  
-        [https://www.youtube.com/watch?v=rfscVS0vtbw](https://www.youtube.com/watch?v=rfscVS0vtbw)  
-        - **Documentación Streamlit** para crear apps interactivas: [https://docs.streamlit.io/](https://docs.streamlit.io/)  
-        - **Libros y artículos sobre métodos numéricos** y aplicaciones prácticas en finanzas, física, IA, etc.
+        - **Libro recomendado**: *Numerical Analysis* de Richard L. Burden & J. Douglas Faires (contiene capítulos completos sobre Bisección, Newton-Raphson y Secante).  
+        - **Método de Bisección explicado** (YouTube):  
+        [https://www.youtube.com/watch?v=V6PQXauGqRs](https://www.youtube.com/watch?v=V6PQXauGqRs)  
+        - **Método de Newton-Raphson explicado** (YouTube):  
+        [https://www.youtube.com/watch?v=7I3Y_JF9FvA](https://www.youtube.com/watch?v=7I3Y_JF9FvA)  
+        - **Método de la Secante explicado** (YouTube):  
+        [https://www.youtube.com/watch?v=g7FO5WvE0jU](https://www.youtube.com/watch?v=g7FO5WvE0jU)  
         """)
 
-        st.subheader("Video tutorial recomendado")
-        st.video("https://www.youtube.com/watch?v=WC4_YpdgE18&list=PL7HAy5R0ehQXnHqAEJUNb1ci_24cUQ4L5")
+        st.subheader("🎥 Video tutorial recomendado")
+        st.video("https://www.youtube.com/watch?v=nfXeMHtbFok")
